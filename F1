@@ -1,0 +1,4 @@
+Write a prompt asking ChatGPT to act as a college timetable coordinator and create a weekly class timetable for a second-year CSE section with 6 subjects.
+Create a weekly timetable for a 2nd-year CSE student from Monday to Saturday. College timings are 9:00 AM to 4:30 PM. Include the following six subjects: Mathematics, 
+Applied Science, Tamil, English, C Programming, and AI Tools. Repeat one subject during the week. Include short breaks and a lunch break. Display the timetable in a
+clear and organized table format.
